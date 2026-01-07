@@ -1,5 +1,5 @@
 # Streamlining-Cafe-Management
-# ☕ Streamlining Cafe Management System
+#  Streamlining Cafe Management System
 
 A responsive and user-friendly cafe/restaurant website designed to streamline customer interaction and improve online presence.  
 This project includes menu browsing, table booking, and informational pages built using modern web technologies.
